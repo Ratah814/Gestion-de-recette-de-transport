@@ -1,0 +1,14 @@
+127.0.0.1 - - [18/Apr/2024:15:43:24 +0100] "HEAD /netbeans-tomcat-status-test HTTP/1.1" 404 -
+127.0.0.1 - - [18/Apr/2024:15:43:24 +0100] "HEAD /netbeans-tomcat-status-test HTTP/1.1" 404 -
+127.0.0.1 - - [18/Apr/2024:15:43:25 +0100] "GET /manager/text/ HTTP/1.1" 401 2562
+127.0.0.1 - nadine [18/Apr/2024:15:43:42 +0100] "GET /manager/text/ HTTP/1.1" 200 42
+127.0.0.1 - - [18/Apr/2024:15:43:42 +0100] "HEAD /netbeans-tomcat-status-test HTTP/1.1" 404 -
+127.0.0.1 - nadine [18/Apr/2024:15:43:42 +0100] "GET /manager/text/ HTTP/1.1" 200 42
+127.0.0.1 - - [18/Apr/2024:15:43:42 +0100] "HEAD /netbeans-tomcat-status-test HTTP/1.1" 404 -
+127.0.0.1 - nadine [18/Apr/2024:15:43:42 +0100] "GET /manager/text/ HTTP/1.1" 200 42
+127.0.0.1 - - [18/Apr/2024:15:43:42 +0100] "HEAD /netbeans-tomcat-status-test HTTP/1.1" 404 -
+127.0.0.1 - nadine [18/Apr/2024:15:43:42 +0100] "GET /manager/text/ HTTP/1.1" 200 42
+127.0.0.1 - nadine [18/Apr/2024:15:43:42 +0100] "GET /manager/text/list HTTP/1.1" 200 400
+127.0.0.1 - nadine [18/Apr/2024:15:43:42 +0100] "GET /manager/text/list HTTP/1.1" 200 400
+127.0.0.1 - nadine [18/Apr/2024:15:43:46 +0100] "GET /manager/text/deploy?config=file%3A%2FC%3A%2FUsers%2FACER%2FAppData%2FLocal%2FTemp%2Fcontext6265703236136697604.xml&path=/WebApplication1 HTTP/1.1" 200 86
+127.0.0.1 - nadine [18/Apr/2024:15:43:46 +0100] "GET /manager/text/start?path=/WebApplication1 HTTP/1.1" 200 86
